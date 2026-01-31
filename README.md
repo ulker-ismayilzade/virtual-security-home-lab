@@ -1,5 +1,3 @@
-# virtual-security-home-lab
-Description: Documentation of a professional cybersecurity lab environment built for penetration testing and network analysis.
 # Virtual Security Home Lab
 This repository outlines the architecture and setup of a virtualized home lab environment used for hands-on cybersecurity training and vulnerability research.
 
